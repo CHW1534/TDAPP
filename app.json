@@ -1,0 +1,100 @@
+{
+  "expo": {
+    "name": "TDAPP",
+    "slug": "tdapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpg",
+    "scheme": "tdapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tdapp.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.jpg",
+        "backgroundColor": "#0A0A0B"
+      },
+      "package": "com.tdapp.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/sounds/tdapp_noti.mp3"
+          ]
+        }
+      ],
+      "@sentry/react-native",
+      "expo-image",
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      "expo-audio",
+      "expo-share-intent",
+      "expo-speech-recognition",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "EnfoqueHoy",
+              "label": "Enfoque Hoy (4x2)",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "description": "Progreso y próximas tareas de hoy",
+              "previewImage": "./assets/widgets/enfoque_hoy.png",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "NotaRapida",
+              "label": "Nota Rápida (2x2)",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "description": "Captura rápida de notas",
+              "previewImage": "./assets/widgets/nota_rapida.png",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "Proximos",
+              "label": "Próximos (2x2)",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "description": "Próximas entregas",
+              "previewImage": "./assets/widgets/proximos.png",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "ResumenListas",
+              "label": "Resumen Listas (4x1)",
+              "minWidth": "250dp",
+              "minHeight": "40dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 1,
+              "description": "Conteo por categorías",
+              "previewImage": "./assets/widgets/resumen_listas.png",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
