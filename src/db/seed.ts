@@ -96,6 +96,8 @@ export async function initDatabase(): Promise<void> {
     }))
   );
 
+  if (!__DEV__) return;
+
   for (const t of SEED_TASKS) {
     await db.insert(tasks).values({
       id: t.id,
