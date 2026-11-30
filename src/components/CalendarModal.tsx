@@ -173,7 +173,9 @@ export function CalendarModal({
 
         {/* Tarjeta del Calendario */}
         <GestureDetector gesture={monthSwipeGesture}>
-          <View className={`mx-5 rounded-3xl p-4 border ${cardClass}`}>
+          <View
+            className={`mx-4 rounded-3xl p-3.5 border max-w-[520px] w-full self-center ${cardClass}`}
+          >
           <View className="flex-row mb-2">
             {WEEKDAYS.map((w) => (
               <View key={w} className="flex-1 items-center">

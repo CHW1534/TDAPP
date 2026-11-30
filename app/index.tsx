@@ -611,7 +611,7 @@ export default function HomeScreen() {
 
       {/* TAB BAR NATIVO */}
       <View
-        className={`flex-row items-center justify-around pt-2 pb-2 px-6 border-t ${
+        className={`flex-row items-center justify-around pt-2 pb-2 px-2 border-t ${
           darkMode
             ? "bg-[#0A0A0B] border-zinc-800/70"
             : "bg-[#FAFAFA] border-zinc-200/70"
@@ -624,7 +624,7 @@ export default function HomeScreen() {
             <Pressable
               key={tab.id}
               onPress={() => setActiveTab(tab.id)}
-              className={`items-center justify-center w-20 py-1.5 rounded-xl ${
+              className={`flex-1 items-center justify-center py-1.5 rounded-xl mx-1 ${
                 active
                   ? darkMode
                     ? "bg-zinc-800/80 opacity-100"

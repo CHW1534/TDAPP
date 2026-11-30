@@ -122,11 +122,11 @@ export function VoiceNoteModal({
           </Pressable>
         </View>
 
-        <View className="items-center my-6 gap-4">
+        <View className="items-center my-4 gap-3">
           <Animated.View style={pulseStyle}>
             <Pressable
               onPress={() => (isListening ? stopDictation() : startDictation())}
-              className={`w-24 h-24 rounded-full items-center justify-center ${
+              className={`w-20 h-20 rounded-full items-center justify-center ${
                 isListening
                   ? "bg-rose-500"
                   : darkMode

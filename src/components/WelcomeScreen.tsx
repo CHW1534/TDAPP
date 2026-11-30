@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Image, Pressable, Text, View } from "react-native";
+import { Image, Pressable, ScrollView, Text, View } from "react-native";
 import Animated, {
   FadeIn,
   FadeInDown,
@@ -128,7 +128,15 @@ export function WelcomeScreen({ onStart, darkMode }: WelcomeScreenProps) {
       </Text>
 
       {/* Centro Editorial + Showcase Animado de Features */}
-      <View className="my-auto gap-6">
+      <ScrollView
+        className="flex-1 my-2"
+        contentContainerStyle={{
+          flexGrow: 1,
+          justifyContent: "center",
+          gap: 20,
+        }}
+        showsVerticalScrollIndicator={false}
+      >
         <Animated.View
           key={current.id}
           entering={FadeInUp.duration(260)}
@@ -250,7 +258,7 @@ export function WelcomeScreen({ onStart, darkMode }: WelcomeScreenProps) {
             );
           })}
         </Animated.View>
-      </View>
+      </ScrollView>
 
       {/* CTA Zone */}
       <Animated.View
